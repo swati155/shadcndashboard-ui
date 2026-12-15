@@ -1,0 +1,1 @@
+var e=`/shadcndashboard-ui/assets/user-4-C2nJxgD7.png`,t=`/shadcndashboard-ui/assets/user-6-LLP-jgkQ.png`,n=`/shadcndashboard-ui/assets/user-7-1--IXVgy.png`;export{t as n,e as r,n as t};

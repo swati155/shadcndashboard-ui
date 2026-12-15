@@ -1,0 +1,1 @@
+var e=`/shadcndashboard-ui/assets/avtar-B4XjYZAk.webp`;export{e as t};

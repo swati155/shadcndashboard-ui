@@ -1,0 +1,1 @@
+var e=`/shadcndashboard-ui/assets/user-8-Dmi-EV_p.png`;export{e as t};

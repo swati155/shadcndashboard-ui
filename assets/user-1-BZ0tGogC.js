@@ -1,0 +1,1 @@
+var e=`/shadcndashboard-ui/assets/user-1-Dsgs25US.png`;export{e as t};
